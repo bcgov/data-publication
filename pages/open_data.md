@@ -22,10 +22,9 @@ Refer to the [Open Data Workflow](open_data_w.md) to better understand the proce
 
 ## Resources
 
-The following is a list of resources to support the use and publishing of the open license with the B.C. Government:
-+ [_Open Government Licence - British Columbia_](https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61)
-+ [_Open Data Physical Dataset Format Standard_](https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61#about)
-+ [_Open Data Assessment and Checklist_](https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61#assessment)
-+ [_API Terms of Use for Information provided under the OGL-BC_](https://www2.gov.bc.ca/gov/content?id=D1EE0A405E584363B205CD4353E02C88)
+[About the Open Information and Open Data Policy:](https://www2.gov.bc.ca/gov/content?id=48A2761910D6462EB8762758C54224EA#about)
++ Open Government Licence - British Columbia (OLG-BC)
++ Open Data Assessment Checklist
++ Open Data Physical Dataset Format Standard
 
 -------------------------------------------------------
