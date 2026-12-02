@@ -113,21 +113,19 @@ A data component is any object used to capture or store information about the da
 
 This section presents the general principles used for naming and describing any of the data components. It includes the process for creating acronyms and abbreviations. Subsequent sections show where these principles are augmented and constrained to meet more specific requirements of the software or the management of the components.
 
-### Dataset and Application Acronym
+### Dataset Acronym or Prefix
 
-The dataset or application acronym is used to locate information about the data set and to name data components within DataBC's environments. It is first identified and confirmed in the whiteboard sessions with the business area.
+The dataset acronym or prefix is used to help organize and locate information about the dataset and to name data components within DataBC's environments. It is first identified and confirmed in the whiteboard sessions with the business area.
 
-The title of the dataset or application, and the acronym derived from it, are the first pieces of information resulting from the initial whiteboard sessions and must be agreed upon before any data design occurs.
+A prefix to the dataset name is used for all database objects created on any of the DataBC program's databases. It is 3 to 5 characters in length and should be a representation of the business function of the dataset. Datasets related to each other by a business function will have the same prefix. It is used to identify the dataset business function and will group similar datasets together alphabetically. It is mandatory that the dataset prefix be vetted by DataBC's DA and DBA for duplication as it must be unique. 
 
-The acronym is 3 to 5 characters in length and should be a representation of the business function of the dataset or the application that the dataset supports. It is used to identify the dataset or application in the Meta Repository (currently Oracle Designer) container name, all accounts on delivery servers, database schemas, and the prefix for all database objects created on any of the DataBC program's databases. It is mandatory that the dataset acronym be vetted by DataBC's DA and DBA for duplication as it must be unique. 
+In a data warehouse (e.g., DataBC's BCGW), the prefix should represent a business function rather than any particular application since application names can change while the function of a dataset might not. In a database designed for holding data that supports applications (e.g., DataBC's DBC database), a prefix should represent the particular application that the data supports. 
 
-In a database designed for holding data that supports applications (e.g., DataBC's DBC database), an acronym should represent the particular application that the data supports. In a data warehouse (e.g., DataBC's BCGW), an acronym should represent a business function rather than any particular application since application names can change while the function of a dataset might not.
+An example of a dataset/application prefix naming is the acronym "FWA" which maps to the title "Fresh Watershed Atlas". All Freshwater Atlas datasets will have the same "FMW" prefix.
 
-An example of dataset/application acronym naming is FWA which maps to the title "Fresh Watershed Atlas". Usually the acronym is the first letter of each word in the title.
+This prefix  is also used on all 'physical' database objects such as tables, views, packages, sequences, primary key names, foreign key names, roles and proxies. Functions and procedures that are not encapsulated in packages must also be prefixed with this prefix.
 
-This acronym is prefixed to all 'physical' database objects such as tables, views, packages, sequences, primary key names, foreign key names, roles and proxies. Functions and procedures that are not encapsulated in packages must also be prefixed with this acronym.
-
-The intent of requiring the prefixing the Dataset and Application Acronym on all objects is to reduce the possibility of namespace collisions. 
+The intent of requiring the prefixing of the dataset and all objects is to reduce the possibility of namespace collisions (i.e., ensuring no object names are duplicated in a data repository). 
  
 ------------------------------------------------------------------------------
 
