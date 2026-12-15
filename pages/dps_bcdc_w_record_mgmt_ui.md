@@ -205,6 +205,7 @@ This is the Sub-Organization (often the Branch or Division) that is the custodia
 + This is a required field
 + When data and/or metadata is created or managed on behalf of a client business area:
 	+ The client business area must be identified in the ‘Published by’ field.
+   
  	+ A primary contact from that client business area must be provided. 
 
 [**Core Administrative and Descriptive Metadata Guidelines**](https://www2.gov.bc.ca/gov/content?id=7284582C81DF4FD6AE89898C535851F1)
