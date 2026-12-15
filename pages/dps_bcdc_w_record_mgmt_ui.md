@@ -201,8 +201,11 @@ This is automatically generated while typing in the _**Title**_ with special cha
 
 ### Published by \* (`owner_org`) <a name="published-by"></a>
 
-This is the Sub-Organization (often the Branch or Division) under which the metadata record is created and published.
+This is the Sub-Organization (often the Branch or Division) that is the custodial business area, responsible for the program or project under which the data was created. 
 + This is a required field
++ When data and/or metadata is created or managed on behalf of a client business area:
+	+ The client business area must be identified in the ‘Published by’ field.
+ 	+ A primary contact from that client business area must be provided. 
 
 [**Core Administrative and Descriptive Metadata Guidelines**](https://www2.gov.bc.ca/gov/content?id=7284582C81DF4FD6AE89898C535851F1)
 + This field aligns with the standard field **CREATOR**.
